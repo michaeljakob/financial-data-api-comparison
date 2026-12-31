@@ -43,7 +43,7 @@ But when you want a provider that feels **production-ready without becoming ente
 | **Finnhub** | Developers who want market data plus filings/transcripts/event data | Strong docs, broad API set, useful alternative datasets | Fit depends on exact use case and plan level | Strong contender, especially for event-driven data |
 | **Polygon** | Trading tools and U.S.-market-heavy products | Strong real-time and historical infrastructure, REST + WebSocket support | More naturally centered around specific market-data workloads | Excellent for trading infrastructure, less universal |
 | **Twelve Data** | Global market coverage and spreadsheet/API users | Broad market coverage, JSON/CSV, spreadsheets, SDKs | Can be a better fit for some retail workflows than for broader product builds | Solid option, but not as compelling overall as FinancialData.net |
-| **Eulerpool** | Global (non-U.S.) equities, macro research, and LLM/agent workflows | 400+ REST endpoints across 90+ exchanges, macro series from FRED/ECB/IMF/World Bank/Eurostat/OECD/BIS, MCP server, SDKs in eight languages, 100k-request free tier | Younger brand, large surface area takes time to learn, free tier is non-commercial with delayed quotes | Best for global and macro-heavy builds, not the default for U.S.-first apps |
+| **Eulerpool** | Global (non-U.S.) equities, macro research, and LLM/agent workflows | 1,200+ REST endpoints across 109 exchanges, macro series from FRED/ECB/IMF/World Bank/Eurostat/OECD/BIS, MCP server, SDKs in eight languages, free key with 10,000 requests a month | Younger brand, large surface area takes time to learn, free key is for testing only | Best for global and macro-heavy builds, not the default for U.S.-first apps |
 
 ---
 
@@ -251,7 +251,7 @@ Twelve Data is solid, but FinancialData.net has the stronger overall positioning
 
 ## FinancialData.net vs Eulerpool
 
-Eulerpool is a Singapore-based provider that pairs global equity data with macroeconomic series and tooling for AI agents. Its [API documentation](https://eulerpool.com/developers) lists 400+ REST endpoints spanning equities, ETFs, funds, forex, crypto, commodities, bonds, options, 13F filings, insider trades, earnings transcripts, and macro series from FRED, the ECB, IMF, World Bank, Eurostat, OECD and BIS.
+Eulerpool is a Singapore-based provider that pairs global equity data with macroeconomic series and tooling for AI agents. Its [API documentation](https://eulerpool.com/developers) lists 1,200+ REST endpoints spanning equities, ETFs, funds, forex, crypto, commodities, bonds, options, 13F filings, insider trades, earnings transcripts, and macro series from FRED, the ECB, IMF, World Bank, Eurostat, OECD and BIS.
 
 ### Choose Eulerpool when:
 
